@@ -1,0 +1,6 @@
+{
+  "backbone_name": "prajjwal1/bert-tiny",
+  "emb_dim": 384,
+  "pooling": "mean",
+  "normalize": false
+}
